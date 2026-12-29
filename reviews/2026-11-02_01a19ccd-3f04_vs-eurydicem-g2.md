@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | draft (blind pass done; not discussed, by request) |
+| **Status** | draft (blind pass done; not discussed, by request; mulligan revisited 29 Dec 2026) |
 | **Replay** | `01a19ccd-3f04` (`python3 tools/brief.py 01a19ccd-3f04 --turn N`) · [duels.ink viewer](https://duels.ink/replay/01a19ccd-3f04-7004-bb88-9a2aa0083e22?step=0) |
 | **Format** | Core Constructed (from game 1), best-of-three. Set 14 era: inks revealed before the coin toss |
 | **Decks** | You: Amber/Steel Rockstar Aggro, the Lilo list. Them: Amber/Ruby Candle Control, from game 1 |
@@ -15,11 +15,10 @@
 - **Good plays:** [10](#turn-10) (Mikes' reveals first, ICE OUT on Olaf, a Bundled Up kept back), [12](#turn-12)
   (Lilo & Stitch alone, Bundled Up kept), [14](#turn-14), [18](#turn-18), [20](#turn-20) (David exerted as a
   Bodyguard) and [22](#turn-22).
-- **Close calls:** [4](#turn-4) (Willow and Stitch rather than Bundled Up and a free Pudge), [16](#turn-16) (Pudge
+- **Close calls:** the [mulligan](#turn-0) (a Mike kept; revisited), [4](#turn-4) (Willow and Stitch rather than Bundled Up and a free Pudge), [16](#turn-16) (Pudge
   quested into Liquidator).
 - **Inaccuracies / mistakes / blunders:** one mistake, [6](#turn-6): Lilo & Stitch inked rather than Shifted onto
-  Stitch for 2. Three inaccuracies: the [mulligan](#turn-0), and Toulouse inked on [2](#turn-2) and again on
-  [8](#turn-8).
+  Stitch for 2. Two inaccuracies: Toulouse inked on [2](#turn-2) and again on [8](#turn-8).
 - **Unwinnable from:** [22](#turn-22), after two Olafs, Sulley and Red Alert took 5 lore and David on turn 21.
 
 **What decided it:** Raging Storm on [11](#turn-11), the first turn Mickey's drops made 8 possible, with no Toulouse
@@ -54,25 +53,30 @@ in the Citations section at the end, as they stood when they were cited.
 **What you did:** on the draw, kept Mike, Lilo – Bundled Up, Willow and Pudge, and sent back Lilo – Rock Star and two
 Mikes.
 
-**Verdict:** an **inaccuracy**. Keeping **Mike, Bundled Up, Willow and Pudge** is suboptimal because three of the four
-are uninkable and Mike quests for 1, and keeping **Bundled Up, Pudge and Rock Star** is better because Bundled Up is a
-Lilo: Pudge comes free with her, and Rock Star Shifts onto her for 4. `tools/mulligan.py` (800 deals each, candidates
-run before your mulligan was shown):
+**Verdict:** **close call** *(revisited 29 Dec 2026 with the simulator fixed; the blind pass called it an inaccuracy)*. Sending back Rock
+Star and two Mikes is right, and so is keeping Bundled Up with Pudge, who comes free beside her. The question is the one Mike you kept.
+`tools/mulligan.py`, 1,500 deals each. It charges full price for every card, so the "abilities counted" column comes from a one-off
+version (1,000 deals) that adds Pudge's free play beside a Lilo, Grandmother Willow's discount and Lilo & Stitch's Shift:
 
-| Option | Ink on turns 1–4 | Play turns (of 4) | Lore by turn 4 | Characters by turn 4 | Interaction by turn 4 |
+| Option | Ink on turns 1–4 | Play turns (of 4) | Lore by turn 4 | Lore, abilities counted | Characters by turn 4 |
 |---|---|---|---|---|---|
-| Keep all 7 | 8.57 | 3.21 | 4.3 | 4.4 | 16% |
-| Keep Bundled Up, Willow, Pudge, Rock Star | 9.39 | 3.66 | 8.3 | 5.1 | 37% |
-| Keep that and a Mike | 9.20 | 3.54 | 7.8 | 4.9 | 31% |
-| **Keep Bundled Up, Pudge, Rock Star** | 9.52 | 3.74 | 8.9 | 5.2 | 42% |
-| Keep Bundled Up, Pudge, Willow | 9.38 | 3.74 | 8.9 | 5.2 | 37% |
-| **As played** (Mike, Bundled Up, Willow, Pudge) | 9.18 | 3.66 | 7.2 | 5.1 | 31% |
-| Full mulligan | 9.66 | 3.90 | 9.0 | 5.6 | 52% |
+| Keep all 7 | 8.56 | 3.22 | 6.6 | 8.4 | 4.4 |
+| Keep Bundled Up, Willow, Pudge, Rock Star | 9.37 | 3.65 | 8.8 | 12.6 | 5.1 |
+| Keep that and a Mike | 9.18 | 3.54 | 8.2 | 11.4 | 4.9 |
+| Keep Bundled Up, Pudge, Rock Star (the coach's first pick) | 9.52 | 3.73 | 9.3 | 13.0 | 5.2 |
+| **Keep Bundled Up, Pudge, Willow** | 9.36 | 3.73 | 9.4 | 13.3 | 5.2 |
+| **As played** (Mike, Bundled Up, Willow, Pudge) | 9.16 | 3.65 | 8.9 | 12.3 | 5.1 |
+| Full mulligan | 9.67 | 3.90 | 10.1 | 12.6 | 5.6 |
 
-- **The gap is the largest of the mulligans flagged in this set** (1.7 lore by turn 4 against the three-card keeps
-  and the full mulligan). Mike is the weakest of the 2-drops here: 1 lore, no strength, and his reveal feeds them too.
-- Inaccuracy rather than mistake: every kept card is a 2-drop you can play, and Bundled Up with a free Pudge is your
-  best start ([MULL-1](#cite-mull-1), [MULL-2](#cite-mull-2)). Confidence: medium.
+- **What Mike costs:** half a lore to a lore by turn 4 against the same keep without him. He quests for 1, and he's a third card that
+  can't be inked.
+- **What he brings, which the simulator doesn't count:** FIND A FRIEND looks for a character when he's played and each time he quests.
+  56 of your 60 cards are characters, so he nearly always finds you one. Candle Control is mostly actions and items, so he finds them
+  one about a quarter of the time, and an early gift is the cheapest kind, while their ink is short ([H-13](#cite-h-13)).
+- **Cards matter here:** after a Raging Storm you rebuild from your hand.
+- Up to a lore against an extra card or two is about even. Confidence: medium-low ([MULL-1](#cite-mull-1), [MULL-2](#cite-mull-2)).
+- **What changed:** the first version put the gap at 1.7 lore and called it the largest in the set. Most of that came from a fault in the
+  simulator (see [the coach's errors](#coachs-errors)). It also counted Mike's reveal only as a gift to them.
 
 <a id="turn-1"></a>
 
@@ -356,6 +360,9 @@ LAYERS and shows her dying to a challenge she survives ([16](#turn-16)).
 
 | When | Error | How it was caught | How it won't happen again |
 |---|---|---|---|
+| Pre-game (found 29 Dec 2026) | The simulator broke ties on ink by a card's place in the hand, not by lore, so a 1-lore 1-drop could go down before a 2-lore one. The verdict leaned on its lore figures | Another game's review, where the same keep gave two different figures | Fixed on 29 Dec 2026: ties go to the most lore, and a test checks that the order of the kept cards changes nothing |
+| Pre-game (found 29 Dec 2026) | The simulator doesn't count Pudge's free play, Willow's discount or Lilo & Stitch's Shift, and the verdict didn't say so | Revisiting the mulligan | Proposed: the simulator counts these three, since this deck's keeps turn on them |
+| Pre-game (found 29 Dec 2026) | Mike's FIND A FRIEND was counted only as a gift to them, not as a card for you | Revisiting the mulligan with [H-13](#cite-h-13), danny's argument of 17 Nov 2026 | Done since: the knowledge base's note on Mike weighs both cards, and the brief lists that note whenever he's in view |
 
 ## Open questions
 - [Turn 6](#turn-6): Dale with SPIKE SUIT and a Stitch trade, or Lilo & Stitch Shifted in? The coach's line is more
@@ -397,3 +404,22 @@ the anchor it prints. Never link into the private repository. -->
 
 > 2. **Some games are unwinnable.** Draws and matchups can make a game lost whatever the player does. Say so
 >    when it's true, rather than inventing mistakes to explain a loss.
+
+<a id="cite-h-13"></a>**H-13**: hypothesis, `kb/strategy/hypotheses.md` at `f2eaa07` (2026-12-29), working tree
+
+> ### H-13. Mike – Heroic Climber's gift to the opponent costs most when their hand is short
+> - **Claim** (danny and the coach, 2026-11-17): FIND A FRIEND gives each player a character. Theirs costs little when
+>   their hand is full and their ink short, as early in the game: then Mike's 4-willpower body and the card you get are
+>   worth more, and being wider than them is how Rockstar wins. It costs most when they hold 0–2 cards or have spare
+>   ink, so they can play what it finds, and near 20, when any card might be their answer.
+> - **Why:** an extra card matters only if they can play it before the game ends, and a Rockstar hand empties faster
+>   than theirs.
+> - **Evidence for** (what happened to the cards it gave them: outcomes, so pattern evidence only;
+>   `kb/cards/mike-wazowski-heroic-climber.md`): early gifts were inked or never played (01a1cedf-0be6; 01a1cee4-b587
+>   turn 6), while gifts to short hands late were played (01a1cbca-787d turn 16, a Demona – Scourge to a one-card hand;
+>   01a1cec3-3345 turn 18, Lionheart).
+> - **Evidence against:** none yet. The blind reviews first proposed "play Mike only when the character he finds you is
+>   worth more than what their top card might be", which ignored their hand and ink; danny disagreed, and two verdicts
+>   were revisited to close calls (01a1cee4-b587 turn 6, 01a1cbe6-f3a8 turn 11). 01a1cbca-787d turn 16 stood: their
+>   hand was down to one card.
+> - **Status:** open (danny's argument, with the coach's qualifier on short hands).
