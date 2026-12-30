@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | draft (blind pass done, not yet discussed) |
+| **Status** | draft (discussion under way, 2026-12-30) |
 | **Replay** | `01a1ccd4-187e` (`python3 tools/brief.py 01a1ccd4-187e --turn N`) · [duels.ink viewer](https://duels.ink/replay/01a1ccd4-188e-7fbd-8216-6df458e69e15?step=0) |
 | **Format** | Core Constructed. Set 14 era: inks revealed before the coin toss |
 | **Decks** | You: Amber/Steel Rockstar Aggro, your Lilo list. Them: Amethyst/Steel ([the coach's notes on Midrange](#cite-kb-meta-archetypes-amethyst-steel-midrange-how-it-plays)); archetype as it became clear: Midrange with the Gargoyles (Lexington, Angela, Demona, Goliath), from turn 6 |
@@ -17,7 +17,8 @@
 - **Inaccuracies / mistakes / blunders:**
   - **Inaccuracies, [3](#turn-3) and [7](#turn-7):** Lilo stayed home on turn 3; on turn 7 the Shift waited again (1
     lore when 5 and a Pepita kill were there).
-  - **Mistakes, [5](#turn-5), [9](#turn-9) and [13](#turn-13):** turns 5 and 9 scored 0 with Lilo & Stitch in hand and
+  - **Inaccuracy, [5](#turn-5)** (revisited in discussion, first called a mistake).
+  - **Mistakes, [9](#turn-9) and [13](#turn-13):** turns 5 and 9 scored 0 with Lilo & Stitch in hand and
     two dry Shift bases (and turn 9's Mike gave them Tinker Bell – Giant Fairy); on turn 13 Lilo – Bundled Up sat idle
     while Lexington had 1 willpower left.
 - **Unwinnable from:** [19](#turn-19).
@@ -120,6 +121,24 @@ challenger. The Shift and both quests are better: 5 lore, and their two challeng
 questers between them, giving up both their quests to do it; a Lilo & Stitch they leave alone quests for 3 every turn
 after. Even keeping Lilo & Stitch ready after the Shift, Lilo – Bundled Up's quest was free. The confidence is medium
 because Mowgli showed you their hand, which the coach can't see ([QC-3](#cite-qc-3), [TEMPO-1](#cite-tempo-1)).
+
+**Discussion (2026-12-30):** your reasons, in short: Rafiki and Pepita together can take Lilo & Stitch after her 3 lore; a Demona – Imperious with
+Rush could then take the other Lilo and leave you with no board; Shifting and staying ready risks Peter Pan's Shadow exerting her before she's
+scored; and you like to use her Support at once to win a challenge, when nothing of theirs was exerted. So you looked at their hand, held the
+Mikes so as not to give them cards, and went a character wider.
+
+**Revisited: mistake → inaccuracy** (confidence medium), from what you knew on turn 5. Every one of those risks is real, and your line lost nothing.
+The coach still prefers the Shift, for a reason the review left out:
+- **Killing her costs them both challengers.** She deals 3 back to each, which banishes Rafiki and Pepita. So their best attack takes Lilo & Stitch
+  and the Lilo under her for the two cards that hunt this deck early, and you've scored 5.
+- **Which Lilo you keep matters.** Shift onto Snow Artist and keep Bundled Up: she ignores the first hit, so even Demona – Imperious leaves you a
+  character. Keep Snow Artist instead, and Demona does clear the board, as you say.
+- **What beats it is Angela** (about 1 in 5): Pepita with +2 and Resist 2 kills her alone and lives.
+- **Shifting and staying ready is the worst of the three,** as you say: the Shadow (over 1 in 3) then gets her with no lore scored.
+
+**A correction to this review:** it argues that characters held back die anyway. Over your 249 games that isn't so: 10% of the characters kept
+ready were gone after the opponent's next turn, against 52% of those exerted (15% and 62% against Amethyst/Steel). What waiting costs is lore and
+time. The verdicts on turns [3](#turn-3), [7](#turn-7) and [9](#turn-9) need another look with that in mind.
 
 <a id="turn-7"></a>
 
@@ -265,6 +284,8 @@ with one Lilo & Stitch able to quest. No verdict.
 1. **Against an exert-and-challenge Midrange deck, holding characters back doesn't save them** ([turns 3](#turn-3),
    [5](#turn-5), [7](#turn-7), [9](#turn-9)): Rafiki, Pepita, Peter Pan's Shadow and Demona reached them anyway, and
    the quests not taken were the race. The same lesson as the two Duccio matches.
+   *Corrected 2026-12-30: too strong. Most characters kept ready do survive; see the correction under [turn 5](#turn-5). What waiting
+   costs is the lore and the time.*
 2. **Knowing their hand is a reason to race, not to wait** ([turn 7](#turn-7)): a Demona – Scourge in their hand is a
    deadline. Every turn before it lands is a turn to score.
 3. **Dale's SPIKE SUIT is the answer to an exert-all turn** ([turn 11](#turn-11)): exerted characters still deal
@@ -286,15 +307,15 @@ Doesn't change the verdicts above.
   have been well ahead when Demona landed.
 
 ## The coach's errors
-Found by the coach during the review; the discussion may add more.
+Found in discussion.
 
 | When | Error | How it was caught | How it won't happen again |
 |---|---|---|---|
-
-None found.
+| Turn 5 | The review said their two challengers would kill Lilo & Stitch, and didn't count that her 3 back kills both of them | danny's answer, 30 Dec 2026, which led to working through every attack | Already made since this review: the brief says whether a group of challengers survives your damage back |
+| Lessons | "Holding characters back doesn't save them" was argued from the times it failed, never counted | A count over danny's 249 Amber/Steel games, 30 Dec 2026 | [H-12](#cite-h-12), which gave the same reason, now carries the count |
 
 ## Open questions
-- **[Turns 5](#turn-5), [7](#turn-7) and [9](#turn-9):** what held Lilo & Stitch back? Was it Rafiki and Pepita
+- **[Turns 7](#turn-7) and [9](#turn-9):** what held Lilo & Stitch back? (danny answered [turn 5](#turn-5) on 2026-12-30, in its discussion.) Was it Rafiki and Pepita
   together being able to kill it, or something in their hand that Mowgli showed you?
 - **[Turn 13](#turn-13):** was Lilo – Bundled Up kept back on purpose?
 
@@ -350,3 +371,41 @@ Copies of the coach's knowledge base cited above, as they stood when they were c
 
 > 2. **Some games are unwinnable.** Draws and matchups can make a game lost whatever the player does. Say so
 >    when it's true, rather than inventing mistakes to explain a loss.
+
+<a id="cite-h-12"></a>**H-12**: hypothesis, `kb/strategy/hypotheses.md` at `3126040` (2026-12-30), working tree
+
+> ### H-12. A Rockstar board should quest every turn against an exert-and-challenge deck
+> - **Claim:** against Midrange decks that remove with exert effects and challengers (Amber/Amethyst and Amethyst/Steel:
+>   Isis, Peter Pan's Shadow, Demona – Scourge, Cheshire Cat's moved damage, Rafiki), Rockstar Aggro's small characters
+>   should quest each turn rather than wait ready. The limit: a quester that would die for nothing to a single
+>   challenger needs a Bodyguard in front of it first (David entering exerted).
+> - **Why:** staying ready protects only from their plain challengers (Rafiki, Hamm). Isis and Shadow exert a chosen
+>   character, Scourge exerts them all, and Cheshire moves damage without a challenge, so ready characters die anyway
+>   and the skipped quests are lore the race can't win back. It's H-6's opposite case: H-6's ready board gained by
+>   drawing cards while it waited, and a board of 1-lore Rockstar characters draws nothing.
+> - **Evidence for** (blind reviews, not yet discussed with danny, who may have had reasons to hold back):
+>   - 01a1cb74-e730 (Toru89, game 2), turns 9 and 11.
+>   - 01a1cbbb-ca0c (Duccio, game 1): Isis exerted Lilo for Rafiki on turn 6; two Cheshires killed Dale and Thomas on
+>     turn 12; Scourge exerted four characters on turn 14.
+>   - 01a1cbca-787d (Duccio, game 3), turn 4 (held back for nothing) and turn 6 (danny's quest beat the coach's wall).
+>   - 01a1cbe6-f3a8 (Duccio, rematch game 1), turns 3 and 5: the Lilo kept home died to Isis and Rafiki on turn 6.
+>   - 01a1ccd4-187e and 01a1ccde-6845 (EzfelDifel, games 1 and 2): four turns of holding back in each.
+> - **Evidence against:** 01a1ced3-11cc (HØT CØCØ, game 3), turns 13 and 15: a ready board did hold their questers back
+>   for two turns, though Cheshire's boosts killed some of it (H-6).
+> - **A limit, from danny** (01a1ced3-11cc turn 12, discussed 29 Dec 2026; the verdict moved from close call to good play):
+>   stay home and build when the questers would die for a little lore, there's no win to threaten (QC-6), and you hold more
+>   cards than they do (four against one). At 3–3, questing Mike and Nani for 2 would have lost both. Time was on his side in
+>   cards, and SPIKE SUIT works the turn Dale lands, so he could wait in hand. What Cheshire can reach dies at home anyway
+>   (Mike, on 2 willpower).
+> - **danny's position on the claim as a whole** (29 Dec 2026): "there are no matchups where i would just quest wrecklessly and
+>   lose my whole board." He challenges when it matters and waits when it isn't the moment for lore. So "every turn" is too
+>   strong: judge each quest by QC-6, and don't cite this against a turn where staying home had a reason.
+> - **Evidence against the reason given** `[coach, a count over danny's 249 Amber/Steel games, 30 Dec 2026]`: "ready characters die anyway" is wrong
+>   as a rule. Of characters that could already act, 10% of those kept ready were gone after the opponent's next turn, against 52% of those
+>   exerted. In Amethyst/Steel and Amber/Amethyst, the matchups this is about, it was 15% against 62% and 12% against 59%. What's left of the
+>   case is the race: the lore not taken, and the free quest turn they get (`kb/decks/amber-steel/working/quest-or-stay-home.md`).
+> - **Evidence for, outside Rockstar Aggro** (01a1fb8a-260a, GreenJayPacker's Detectives vs Retro Device, turns 5 and 11;
+>   discussed 22 Nov 2026): Nick was kept home twice when nothing could punish his quest without slowing their clock.
+>   The limit held too: Toy Drive Officer, which two of theirs could kill for free, was rightly kept home (turn 11).
+> - **Status:** open (six games against three opponents, from undiscussed blind reviews; one discussed game outside
+>   Rockstar Aggro).
