@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | draft (blind pass done, not yet discussed) |
+| **Status** | draft (blind pass done, not yet discussed; turns 5 and 13 rechecked 2 Jan 2027, turn 13 moved to a close call) |
 | **Replay** | `01a1cbbb-ca0c` (`python3 tools/brief.py 01a1cbbb-ca0c --turn N`) · [duels.ink viewer](https://duels.ink/replay/01a1cbbb-ca23-713a-a340-c9a21270a31b?step=0) |
 | **Format** | Core Constructed. Set 14 era: inks revealed before the coin toss |
 | **Decks** | You: Amber/Steel Rockstar Aggro, the third version of your Lilo list. Them: Amber/Amethyst ([the coach's notes on this pair](#cite-kb-meta-archetypes-amber-amethyst-remember-merida-and-midrange-chee-hoo-and-durkules)); archetype as it became clear: Midrange, 95% from turn 3 (Rafiki, Gaston inked) and 100% by turn 11; off-list Eilonwy – Princess of Llyr and Grandmother Willow |
@@ -14,10 +14,9 @@
 ## Summary
 - **Good plays:** [1](#turn-1) (Lilo then Pudge free on turn 1), [7](#turn-7) (Dale for 2 with both Willows, Pudge
   killing Rafiki under SPIKE SUIT), [9](#turn-9) (Pudge for Isis), [11](#turn-11).
-- **Close calls:** [pre-game](#turn-0), [3](#turn-3), [10](#turn-10) (letting Hades draw them 2 to keep Dale).
+- **Close calls:** [pre-game](#turn-0), [3](#turn-3), [13](#turn-13) (no quests at 13–1; rechecked 2 Jan 2027, first called an inaccuracy), [10](#turn-10) (letting Hades draw them 2 to keep Dale).
 - **Inaccuracies / mistakes / blunders:**
   - **Inaccuracy, [turn 5](#turn-5):** Willow and Stitch with no quests, when Dale for 3 made four quests safe.
-  - **Inaccuracy, [turn 13](#turn-13):** no quests at 13–1, which gave them a free quest turn.
 - **Unwinnable from:** turn 15, after Demona – Scourge's exert-all cleared your board on turn 14.
 
 **What decided it:** you held back on turns 3, 5 and 13, and quested on 7 and 11. You reached 13 with them at 0, but two
@@ -119,6 +118,8 @@ SUIT makes your characters deal their {W} back, so you can quest with Lilo, Pudg
   Yours has more characters, which makes this close. Isis (4, castable with 3 thanks to their Willow) can still exert
   a character of yours for Rafiki, so holding back protects less than it seems ([QC-3](#cite-qc-3), [TEMPO-1](#cite-tempo-1)).
 
+**Rechecked (2 Jan 2027): the verdict stands, for a different reason.** "Holding back protects less than it seems" was too strong: over your 249 Amber/Steel games counted on 30 Dec 2026, about 9 in 10 characters left ready lived through the opponent's next turn. What still favours Dale is that he made the quests cheap. Without him Rafiki kills Lilo, Pudge or Willow for nothing. With him down, Rafiki dies doing it. Your line also left an ink unspent and nothing inked. Confidence stays medium-low.
+
 <a id="turn-7"></a>
 
 ### Turn 7: your turn 4
@@ -215,6 +216,12 @@ quest:
 - **Neither line wins quickly.** You need 7 more against a board that kills two or three of yours a turn. Every quest
   that lands now is one you won't have to make into a bigger board ([QC-5](#cite-qc-5), [TEMPO-1](#cite-tempo-1)).
 
+**Rechecked (2 Jan 2027): inaccuracy → close call** (confidence medium-low), from what you knew on turn 13.
+- **The quests were dearer than the review said.** Cheshire Cat or Hades kills Willow, Toulouse or Stitch for nothing, so their board could remove all three, and still quest with the other two: about 16–3, with only Snow Artist left.
+- **Waiting protected more than the review said.** Nothing in play was damaged, so the two Cheshire Cats had nothing to move. What could reach ready characters was Demona – Scourge (about 1 in 4, exerting all of them) or Isis (about 1 in 5, exerting one).
+- **Both lines reach 20 at about the same time.** Waiting gives them 5 lore, which wasn't urgent from 1, and keeps four characters to quest for 5 on turn 15. Questing takes 3 now and leaves one.
+- So neither is clearly better, and the review's "every quest that lands now" left out what the three characters would have made later.
+
 <a id="turn-14"></a>
 
 ### Turn 14: their turn
@@ -242,6 +249,7 @@ for about 5.
    characters you kept home, and Cheshire Cat moves damage onto ready ones. Against Amber/Amethyst Midrange the lore
    you don't take is the main thing holding back loses ([turns 5](#turn-5) and [13](#turn-13); this is the reverse of
    [H-6](#cite-h-6), which is about a deck that keeps drawing).
+   *Corrected 2 Jan 2027: too strong. About 9 in 10 characters left ready live through the turn. What waiting costs is lore and time, and whether that matters depends on the turn.*
 2. **Two Willows discount the same character twice:** Dale for 2, Flash for 0 ([turns 7](#turn-7), [9](#turn-9)).
 3. **Cheshire Cat's boost kills Dale without a challenge,** by moving 2 damage counters, so SPIKE SUIT doesn't help him.
    Count Cheshire's moved damage against your 2-willpower pieces ([turn 12](#turn-12)).
@@ -265,6 +273,7 @@ Found by the coach during the review; the discussion may add more.
 
 | When | Error | How it was caught | How it won't happen again |
 |---|---|---|---|
+| Turns 5 and 13 | The review argued that characters left ready die anyway, from the few cards that reach them (Isis, Demona – Scourge, Cheshire Cat, Shere Khan). Most live: 88% against Amber/Amethyst, 85% against Amethyst/Steel | A count over your games, 30 Dec 2026; every verdict that used it rechecked 2 Jan 2027 | Corrected in the hypothesis it came from ([H-12](#cite-h-12)). Proposed: the brief prints that count beside READY ONES IN REACH, so those cards aren't read as the rule |
 | Turn 1 | The coach planned Lilo alone and Pudge on turn 2, missing that GOOD FRIEND makes Pudge free the turn Lilo is played | Your line | None needed: the brief lists Pudge as free once Lilo is in play. The plan simply didn't sequence it |
 
 ## Open questions
@@ -375,3 +384,41 @@ Copies of the coach's knowledge base cited above, as they stood when they were c
 > - **durkules, Midrange, against danny's Rockstar Aggro (`01a1b152-d00d`, danny won 19–6):** game turn 9, Besties, Assemble!
 >   found Hades, then Isis Vanderchill (4 {S}) killed Nani, Luisa (Challenger +2) killed Lilo – Snow Artist and Demona –
 >   Imperious traded with Pudge: three kills, the only swing turn. Four The Horseman Strikes! seen.
+
+<a id="cite-h-12"></a>**H-12**: hypothesis, `kb/strategy/hypotheses.md` at `2af4081` (2027-01-02), working tree
+
+> ### H-12. A Rockstar board should quest every turn against an exert-and-challenge deck
+> - **Claim:** against Midrange decks that remove with exert effects and challengers (Amber/Amethyst and Amethyst/Steel:
+>   Isis, Peter Pan's Shadow, Demona – Scourge, Cheshire Cat's moved damage, Rafiki), Rockstar Aggro's small characters
+>   should quest each turn rather than wait ready. The limit: a quester that would die for nothing to a single
+>   challenger needs a Bodyguard in front of it first (David entering exerted).
+> - **Why:** staying ready protects only from their plain challengers (Rafiki, Hamm). Isis and Shadow exert a chosen
+>   character, Scourge exerts them all, and Cheshire moves damage without a challenge, so ready characters die anyway
+>   and the skipped quests are lore the race can't win back. It's H-6's opposite case: H-6's ready board gained by
+>   drawing cards while it waited, and a board of 1-lore Rockstar characters draws nothing.
+> - **Evidence for** (blind reviews, not yet discussed with danny, who may have had reasons to hold back):
+>   - 01a1cb74-e730 (Toru89, game 2), turns 9 and 11.
+>   - 01a1cbbb-ca0c (Duccio, game 1): Isis exerted Lilo for Rafiki on turn 6; two Cheshires killed Dale and Thomas on
+>     turn 12; Scourge exerted four characters on turn 14.
+>   - 01a1cbca-787d (Duccio, game 3), turn 4 (held back for nothing) and turn 6 (danny's quest beat the coach's wall).
+>   - 01a1cbe6-f3a8 (Duccio, rematch game 1), turns 3 and 5: the Lilo left ready died to Isis and Rafiki on turn 6.
+>   - 01a1ccd4-187e and 01a1ccde-6845 (EzfelDifel, games 1 and 2): four turns of holding back in each.
+> - **Evidence against:** 01a1ced3-11cc (HØT CØCØ, game 3), turns 13 and 15: a ready board did hold their questers back
+>   for two turns, though Cheshire's boosts killed some of it (H-6).
+> - **A limit, from danny** (01a1ced3-11cc turn 12, discussed 29 Dec 2026; the verdict moved from close call to good play):
+>   leave the board ready and build when the questers would die for a little lore, there's no win to threaten (QC-6), and you hold more
+>   cards than they do (four against one). At 3–3, questing Mike and Nani for 2 would have lost both. Time was on his side in
+>   cards, and SPIKE SUIT works the turn Dale lands, so he could wait in hand. What Cheshire can reach dies ready or not
+>   (Mike, on 2 willpower).
+> - **danny's position on the claim as a whole** (29 Dec 2026): "there are no matchups where i would just quest wrecklessly and
+>   lose my whole board." He challenges when it matters and waits when it isn't the moment for lore. So "every turn" is too
+>   strong: judge each quest by QC-6, and don't cite this against a turn where leaving characters ready had a reason.
+> - **Evidence against the reason given** `[coach, a count over danny's 249 Amber/Steel games, 30 Dec 2026]`: "ready characters die anyway" is wrong
+>   as a rule. Of characters that could already act, 10% of those kept ready were gone after the opponent's next turn, against 52% of those
+>   exerted. In Amethyst/Steel and Amber/Amethyst, the matchups this is about, it was 15% against 62% and 12% against 59%. What's left of the
+>   case is the race: the lore not taken, and the free quest turn they get (`kb/decks/amber-steel/working/quest-or-leave-ready.md`).
+> - **Evidence for, outside Rockstar Aggro** (01a1fb8a-260a, GreenJayPacker's Detectives vs Retro Device, turns 5 and 11;
+>   discussed 22 Nov 2026): Nick was left ready twice when nothing could punish his quest without slowing their clock.
+>   The limit held too: Toy Drive Officer, which two of theirs could kill for free, was rightly left ready (turn 11).
+> - **Status:** open (six games against three opponents, from undiscussed blind reviews; one discussed game outside
+>   Rockstar Aggro).
