@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | draft (discussion under way, 2026-12-30) |
+| **Status** | draft (discussion under way, 2026-12-30; turns 3, 7 and 9 rechecked 2 Jan 2027, all three verdicts stand) |
 | **Replay** | `01a1ccd4-187e` (`python3 tools/brief.py 01a1ccd4-187e --turn N`) · [duels.ink viewer](https://duels.ink/replay/01a1ccd4-188e-7fbd-8216-6df458e69e15?step=0) |
 | **Format** | Core Constructed. Set 14 era: inks revealed before the coin toss |
 | **Decks** | You: Amber/Steel Rockstar Aggro, your Lilo list. Them: Amethyst/Steel ([the coach's notes on Midrange](#cite-kb-meta-archetypes-amethyst-steel-midrange-how-it-plays)); archetype as it became clear: Midrange with the Gargoyles (Lexington, Angela, Demona, Goliath), from turn 6 |
@@ -99,6 +99,8 @@ quest), Stitch is still a dry base for next turn's Shift. Rafiki will be there e
 quest than now, while their exert effects (Peter Pan's Shadow, Demona) are still turns away ([QC-3](#cite-qc-3), [TEMPO-1](#cite-tempo-1)). Inking
 Stitch rather than Mowgli also cost Lilo her extra lore.
 
+**Rechecked (2 Jan 2027): the verdict stands, with less confidence (medium-low).** Lilo would have been safer ready, as the correction under [turn 5](#turn-5) says. The case for the quest is the trade: Rafiki kills her, and is left exerted on 1 willpower with no strength, so Stitch finishes him for nothing. Against the coach's line, it puts Mickey down early against a deck whose challengers usually kill him after a quest or two.
+
 <a id="turn-5"></a>
 
 ### Turn 5: your turn 3
@@ -138,7 +140,7 @@ The coach still prefers the Shift, for a reason the review left out:
 
 **A correction to this review:** it argues that characters held back die anyway. Over your 249 games that isn't so: 10% of the characters kept
 ready were gone after the opponent's next turn, against 52% of those exerted (15% and 62% against Amethyst/Steel). What waiting costs is lore and
-time. The verdicts on turns [3](#turn-3), [7](#turn-7) and [9](#turn-9) need another look with that in mind.
+time. The verdicts on turns [3](#turn-3), [7](#turn-7) and [9](#turn-9) needed another look with that in mind. *Done on 2 Jan 2027: all three stand, with turn 3 held less firmly.*
 
 <a id="turn-7"></a>
 
@@ -164,6 +166,8 @@ Angela and two challengers' quests, with Lilo – Bundled Up, Flash and Mike sti
 quests for 3 a turn. Their Demona – Scourge, the card that punishes a waiting board, is in their hand and comes on
 their 6 ink, about four turns away: the time to score is now ([QC-3](#cite-qc-3), [TEMPO-5](#cite-tempo-5)).
 
+**Rechecked (2 Jan 2027): the verdict stands.** It rests on her Support winning a challenge the turn she lands (Mowgli kills Pepita), which you've since said is how you most like to play her. The last point was too strong, though: a Demona – Scourge in their hand doesn't only punish a waiting board. A ready board makes them spend her and 6 ink to get what an exerted one gives them for nothing.
+
 <a id="turn-9"></a>
 
 ### Turn 9: your turn 5
@@ -187,6 +191,8 @@ the race is slipping while Demona – Scourge, which you know they hold, gets cl
 board. Shifting and questing is better: about 6 lore, Pepita dead for nothing, and whatever they spend killing Lilo &
 Stitch (Rafiki and Lexington together) is two quests they don't make. The second Mike also handed them Tinker Bell –
 Giant Fairy, which Shifts onto their Curious Fairy next turn for 1 damage to each of your characters ([QC-3](#cite-qc-3), [TEMPO-5](#cite-tempo-5)).
+
+**Rechecked (2 Jan 2027): the verdict stands.** It doesn't depend on ready characters dying: the Shift killed Pepita for nothing with her Support, and scored about 6.
 
 <a id="turn-11"></a>
 
