@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | draft (blind pass done, not yet discussed) |
+| **Status** | draft (blind pass done, not yet discussed; turns 3, 5, 7 and 9 rechecked 2 Jan 2027, all four verdicts stand) |
 | **Replay** | `01a1ccde-6845` (`python3 tools/brief.py 01a1ccde-6845 --turn N`) · [duels.ink viewer](https://duels.ink/replay/01a1ccde-6845-77a6-9275-86708332d08c?step=0) |
 | **Format** | Core Constructed. Set 14 era: inks revealed before the coin toss |
 | **Decks** | You: Amber/Steel Rockstar Aggro, your Lilo list. Them: Amethyst/Steel ([the coach's notes on Midrange](#cite-kb-meta-archetypes-amethyst-steel-midrange-how-it-plays)); archetype as it became clear: Midrange with the Gargoyles, known from game 1 (Demona – Betrayer of the Clan and Shere Khan new this game) |
@@ -17,7 +17,7 @@
 - **Inaccuracies / mistakes / blunders:**
   - **Inaccuracies, [3](#turn-3), [5](#turn-5) and [9](#turn-9):** Snow Artist stayed home on turn 3 (2 lore);
     Lilo & Stitch Shifted onto the 2-lore Snow Artist instead of the 1-lore Stitch on turn 5 (2 lore); Lilo & Stitch
-    stayed home on turn 9 (3 lore), though Shere Khan and Demona – Scourge could reach it anyway.
+    stayed ready on turn 9 (3 lore), when three of their cards could reach it all the same.
   - **Mistake, [7](#turn-7):** no ink and no quest, with Dale in hand: 0 lore when Dale and three quests were there.
 - **Unwinnable from:** [19](#turn-19): their board quested for 6 a turn and yours was empty.
 
@@ -99,6 +99,8 @@ it doesn't challenge, you're 2–1 up with Lilo alive. Only Rafiki can challenge
 2- and 3-drop challengers (Pepita, Lexington, Angela) to what Lilo faces when she does quest, as in game 1. [ROLE-1](#cite-role-1),
 [TRADE-3](#cite-trade-3); confidence moderate.
 
+**Rechecked (2 Jan 2027): the verdict stands.** Its reason is the trade, not what happens to ready characters: Rafiki takes Lilo and is then a free kill.
+
 <a id="turn-5"></a>
 
 ### Turn 5: your turn 3
@@ -118,6 +120,8 @@ spends its turn on a 1-drop instead of questing, and is left exerted for Lilo & 
 willpower bought nothing: both their challengers hit for 3. Keeping Willow home for next turn's discount was fine.
 As on turn 3, you held lore back to protect cheap characters against a deck whose challengers would reach them later
 anyway. [QC-3](#cite-qc-3), [TRADE-3](#cite-trade-3); confidence moderate.
+
+**Rechecked (2 Jan 2027): the verdict stands.** "A deck whose challengers would reach them later anyway" was too strong, since most characters left ready live through the turn. Shifting onto Stitch is better because it scores 5 instead of 3, and whichever challenger takes Snow Artist is left exerted for Lilo & Stitch.
 
 <a id="turn-7"></a>
 
@@ -145,6 +149,8 @@ Inking Mickey and playing Dale for 3 with Willow is better, then questing with a
 Lilo – Bundled Up and Mickey are 2-lore bodies, but neither stops a challenge. Dale does. [INK-3](#cite-ink-3), [QC-3](#cite-qc-3), [TRADE-5](#cite-trade-5);
 confidence fairly high.
 
+**Rechecked (2 Jan 2027): the verdict stands.** Dale made the quests cheap, and nothing in it depends on ready characters dying.
+
 <a id="turn-9"></a>
 
 ### Turn 9: your turn 5
@@ -169,6 +175,8 @@ it gave up 3 lore without making it safe:
 Questing with it is better: 10–2 instead of 7–2. If Demona takes it, you trade it for Demona and their turn; if not,
 it keeps scoring 3. Without Lilo & Stitch to hit, their Demona hits Mickey instead. [QC-3](#cite-qc-3), [TRADE-1](#cite-trade-1); confidence
 moderate.
+
+**Rechecked (2 Jan 2027): the verdict stands, with less confidence (medium-low).** In general, leaving a character ready does protect it. Here it only half did, and the review left out one reason: besides Shere Khan and Demona – Scourge, Peter Pan's Shadow could exert her too. They held at least one of the three a bit more than half the time. So waiting gave up 3 lore for less than an even chance of keeping her through the turn, and Demona would still be there on the next one. If Demona takes her exerted, SPIKE SUIT leaves Demona exerted on 1 willpower, where anything of yours finishes her.
 
 <a id="turn-11"></a>
 
@@ -264,7 +272,8 @@ more than the 2 cards.
 ## Lessons
 1. **The same lesson as game 1 and the Duccio matches** ([turns 3](#turn-3), [5](#turn-5), [7](#turn-7),
    [9](#turn-9)): against an exert-and-challenge Midrange deck, the lore you don't take early is what you lose by.
-   Here they didn't even challenge until turn 10; the characters held back would have scored for free.
+   Here they didn't even challenge until turn 10; the characters held back would have scored for free. *Corrected 2 Jan 2027: that last
+   sentence is hindsight, and holding back does protect characters. What it costs is lore and time.*
 2. **Shift onto the base that scores least on its own** ([turn 5](#turn-5)): Lilo & Stitch is named Lilo and Stitch,
    so Snow Artist keeps her +1 under it. Shift onto Stitch, and Snow Artist quests for 2.
 3. **Dale's SPIKE SUIT is the card against a challenger board** ([turn 7](#turn-7)): every challenge into your board
@@ -295,6 +304,7 @@ Found by the coach during the review; the discussion may add more.
 
 | When | Error | How it was caught | How it won't happen again |
 |---|---|---|---|
+| Turn 5 | The review argued that characters left ready die anyway, from the few cards that reach them (Isis, Demona – Scourge, Cheshire Cat, Shere Khan). Most live: 88% against Amber/Amethyst, 85% against Amethyst/Steel | A count over your games, 30 Dec 2026; every verdict that used it rechecked 2 Jan 2027 | Corrected in the hypothesis it came from ([H-12](#cite-h-12)). Proposed: the brief prints that count beside READY ONES IN REACH, so those cards aren't read as the rule |
 | Turns 6–7 | Their undone IMPETUS IMPROVISUS discarded a second Flash, which the undo put back in their hand. The brief counted the Flash as seen but didn't list it under KNOWN IN THEIR HAND, and the coach didn't mention it (no verdict depended on it) | Reading the turn-6 log | Proposed: the brief's known-hand tracker adds a card whose discard was undone, marked "seen in an undone action"; to be checked first whether duels.ink shows undone actions to the other player |
 
 ## Open questions
@@ -392,3 +402,41 @@ Copies of the coach's knowledge base cited above, as they stood when they were c
 <a id="cite-cr-5-2-6-1"></a>**CR 5.2.6.1**: Comprehensive Rules, `kb/rules/cr/05-cards-and-card-types.md` at `c3e5f6f` (2026-11-12), working tree
 
 > **5.2.6.1.** Some characters have two singular names in addition to their printed name. These characters have an ampersand (&) or something else that’s treated as an ampersand (see 5.2.6.3) between the two names listed on the name line. If an effect looks for a card or character with a specified name, the specified name must exactly match one of the names on the card.
+
+<a id="cite-h-12"></a>**H-12**: hypothesis, `kb/strategy/hypotheses.md` at `2af4081` (2027-01-02), working tree
+
+> ### H-12. A Rockstar board should quest every turn against an exert-and-challenge deck
+> - **Claim:** against Midrange decks that remove with exert effects and challengers (Amber/Amethyst and Amethyst/Steel:
+>   Isis, Peter Pan's Shadow, Demona – Scourge, Cheshire Cat's moved damage, Rafiki), Rockstar Aggro's small characters
+>   should quest each turn rather than wait ready. The limit: a quester that would die for nothing to a single
+>   challenger needs a Bodyguard in front of it first (David entering exerted).
+> - **Why:** staying ready protects only from their plain challengers (Rafiki, Hamm). Isis and Shadow exert a chosen
+>   character, Scourge exerts them all, and Cheshire moves damage without a challenge, so ready characters die anyway
+>   and the skipped quests are lore the race can't win back. It's H-6's opposite case: H-6's ready board gained by
+>   drawing cards while it waited, and a board of 1-lore Rockstar characters draws nothing.
+> - **Evidence for** (blind reviews, not yet discussed with danny, who may have had reasons to hold back):
+>   - 01a1cb74-e730 (Toru89, game 2), turns 9 and 11.
+>   - 01a1cbbb-ca0c (Duccio, game 1): Isis exerted Lilo for Rafiki on turn 6; two Cheshires killed Dale and Thomas on
+>     turn 12; Scourge exerted four characters on turn 14.
+>   - 01a1cbca-787d (Duccio, game 3), turn 4 (held back for nothing) and turn 6 (danny's quest beat the coach's wall).
+>   - 01a1cbe6-f3a8 (Duccio, rematch game 1), turns 3 and 5: the Lilo left ready died to Isis and Rafiki on turn 6.
+>   - 01a1ccd4-187e and 01a1ccde-6845 (EzfelDifel, games 1 and 2): four turns of holding back in each.
+> - **Evidence against:** 01a1ced3-11cc (HØT CØCØ, game 3), turns 13 and 15: a ready board did hold their questers back
+>   for two turns, though Cheshire's boosts killed some of it (H-6).
+> - **A limit, from danny** (01a1ced3-11cc turn 12, discussed 29 Dec 2026; the verdict moved from close call to good play):
+>   leave the board ready and build when the questers would die for a little lore, there's no win to threaten (QC-6), and you hold more
+>   cards than they do (four against one). At 3–3, questing Mike and Nani for 2 would have lost both. Time was on his side in
+>   cards, and SPIKE SUIT works the turn Dale lands, so he could wait in hand. What Cheshire can reach dies ready or not
+>   (Mike, on 2 willpower).
+> - **danny's position on the claim as a whole** (29 Dec 2026): "there are no matchups where i would just quest wrecklessly and
+>   lose my whole board." He challenges when it matters and waits when it isn't the moment for lore. So "every turn" is too
+>   strong: judge each quest by QC-6, and don't cite this against a turn where leaving characters ready had a reason.
+> - **Evidence against the reason given** `[coach, a count over danny's 249 Amber/Steel games, 30 Dec 2026]`: "ready characters die anyway" is wrong
+>   as a rule. Of characters that could already act, 10% of those kept ready were gone after the opponent's next turn, against 52% of those
+>   exerted. In Amethyst/Steel and Amber/Amethyst, the matchups this is about, it was 15% against 62% and 12% against 59%. What's left of the
+>   case is the race: the lore not taken, and the free quest turn they get (`kb/decks/amber-steel/working/quest-or-leave-ready.md`).
+> - **Evidence for, outside Rockstar Aggro** (01a1fb8a-260a, GreenJayPacker's Detectives vs Retro Device, turns 5 and 11;
+>   discussed 22 Nov 2026): Nick was left ready twice when nothing could punish his quest without slowing their clock.
+>   The limit held too: Toy Drive Officer, which two of theirs could kill for free, was rightly left ready (turn 11).
+> - **Status:** open (six games against three opponents, from undiscussed blind reviews; one discussed game outside
+>   Rockstar Aggro).
