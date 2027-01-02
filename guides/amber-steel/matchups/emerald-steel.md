@@ -76,25 +76,35 @@ Bundled Up survives it at any size, because she ignores the first damage on an o
 ## Decisions that come up
 
 **1. Shift her now, or hold her?** *mon petit poney rose, turn 6, 1–0 up.* [Board](https://duels.ink/replay/01a2091e-add8-75c8-b1d6-4969ae288789?step=27)
+
 You had two Lilo & Stitch, a Snow Artist ready to Shift onto, and 3 ink. You inked one of them, and played Toulouse and Mickey.
+
 **Shift her and quest.** With only Bobby, Ursula and Angela in play, green steel had no single card that could kill her next turn. It needed a pair, such as Soarf and a second Angela. Her Support couldn't win a challenge: Angela had just given the exerted Ursula Resist +2.
+
 **The opening could have been faster too.** On turn 2 you inked Stitch with Toulouse in hand, and on turn 4 you played Mike with five other cards in hand. Ink Toulouse instead, and turn 4 is Stitch and Mickey: four characters, with Snow Artist questing for 2.
 
 **2. Woolter & Jesse are exerted.** *Yasu, turn 6, 0–3 down.* [Board](https://duels.ink/replay/01a1f0dc-e32b-7d59-b487-e5fb9af24f27?step=23)
+
 Willow makes the Shift cost 2. Lilo & Stitch quests for 3, and her Support sends Stitch in to kill Woolter & Jesse. That's 3–3, for one Stitch. **This is the turn to copy.** Without her or Dale, killing Woolter & Jesse has cost you two characters.
 
 **3. Woolter & Jesse are exerted, and you hold a search card.** *Pendżi, turn 9, 8–0 up.* [Board](https://duels.ink/replay/01a1eba1-7e28-7725-8505-a4ecf9fcbedc?step=40)
+
 Woolter & Jesse were exerted and damaged. You had Besties, Assemble! in hand, and 3 ink.
+
 **Search first, take Mike and play him. Then quest with Lilo & Stitch, send Toulouse in with her Support, and quest with Snow Artist.** That's 13–0, and Mike keeps finding the cards you need for the last 7. The attack costs no ink, so searching first loses nothing.
+
 In the game you took Mowgli instead. He showed you Omnidroid – V.10, which can Shift in for 4 and kill an exerted Lilo & Stitch by itself, so you held back. Even then, attacking is slightly better: she dies whenever she's exerted, and waiting gives green steel a free turn of questing.
 
 **4. Close to winning, but short of cards.** *Meneghesso game 3, turn 9, 11–0 up.* [Board](https://duels.ink/replay/01a1c5cb-9821-7257-81a4-078dbe60287d?step=47)
+
 Make the threat to win. The best version sends Pudge into Angela with Support, and ends on 15 instead of 16. After that, nothing on green steel's board stops you winning next turn.
 
 **5. Angel lands.** *WeedWizard420, turn 9, 9–2 up.* [Board](https://duels.ink/replay/01a1bd40-04ef-77f1-8496-40f7d49cc760?step=47)
+
 **If Angel comes late, ignore it and keep questing.** If Angel comes early, keep threatening lore until green steel has to challenge with Angel, then kill Angel while exerted. That takes 3 damage, or 5 if green steel's hand is empty.
 
 **6. Already behind.** *BringBackBrooms, turn 8, 0–5 down.* [Board](https://duels.ink/replay/01a1b142-eb02-7570-aaf8-96d81f8dbb84?step=34)
+
 Empty your hand onto the board and quest, so that green steel has to respond. Leave one Stitch ready to keep your Snow Artists questing for 2. Don't trade two characters for Woolter & Jesse. When you do challenge, go for Elinor first, then Flash.
 
 ## How sure I am
